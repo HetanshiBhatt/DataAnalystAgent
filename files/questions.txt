@@ -1,0 +1,5 @@
+What is the average sales for the last quarter?
+Show me the trend of customer growth over the past year.
+Identify the top 5 products by revenue.
+Provide a summary of the customer demographics.
+Are there any seasonal patterns in the sales data?
